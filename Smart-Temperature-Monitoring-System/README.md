@@ -91,9 +91,6 @@ Through this project, the following concepts can be explored:
 - Implementation of multiple temperature sensors.
 - Improved alert configuration and monitoring.
 
-## Project Status
-
-Development and hardware testing: Update this section as implementation progresses.
 
 **Technologies:** Arduino | Embedded C/C++ | Microcontrollers | Sensor Interfacing
 
